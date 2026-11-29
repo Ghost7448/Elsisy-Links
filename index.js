@@ -93,10 +93,12 @@ client.on(Events.InteractionCreate, async (interaction) => {
 
   const embed = new EmbedBuilder()
     .setColor(EMBED_COLOR)
-    .setTitle("🌐 جميع روابط Elsisy Community")
-    .setDescription(`**مرحبًا بك في الصفحة الرسمية الخاصة بروابط Elsisy Community.
+    .setDescription(`# 🌐 جميع روابط Elsisy Community
+**
+مرحبًا بك في الصفحة الرسمية الخاصة بروابط Elsisy Community.
 
-يمكنك الوصول إلى جميع صفحاتنا الرسمية من خلال الأزرار الموجودة بالأسفل.**
+يمكنك الوصول إلى جميع صفحاتنا الرسمية من خلال الأزرار الموجودة بالأسفل.
+**
 ━━━━━━━━━━━━━━━━━━━━━━━
 > 💛 تابعنا على جميع منصاتنا ليصلك كل جديد أول بأول.
 ━━━━━━━━━━━━━━━━━━━━━━━`)
