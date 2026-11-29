@@ -93,6 +93,7 @@ client.on(Events.InteractionCreate, async (interaction) => {
 
   const embed = new EmbedBuilder()
     .setColor(EMBED_COLOR)
+    .setTitle("🔗 Elsisy Community | Official Links")
     .setDescription(`# 🌐 جميع روابط Elsisy Community
 **
 مرحبًا بك في الصفحة الرسمية الخاصة بروابط Elsisy Community.
